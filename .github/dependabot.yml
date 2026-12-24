@@ -8,6 +8,11 @@ updates:
       default-days: 7
     open-pull-requests-limit: 3
     versioning-strategy: increase-if-necessary
+    ignore:
+      # `astro check` doesn't support TypeScript 7. Remove this entry when moving to
+      # `@astrojs/ts-content-mapper`.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
     groups:
       node-site-tooling:
         update-types:
