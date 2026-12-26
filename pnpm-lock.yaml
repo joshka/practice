@@ -28,16 +28,16 @@ importers:
         version: 6.0.3
     devDependencies:
       '@tailwindcss/vite':
-        specifier: ^4.3.0
+        specifier: 4.3.5
         version: 4.3.5(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.0))
       '@types/node':
-        specifier: ^26.1.0
+        specifier: 26.6.12
         version: 26.6.12
       markdownlint-cli2:
-        specifier: ^0.25.0
+        specifier: 0.25.0
         version: 0.25.0
       tailwindcss:
-        specifier: ^4.3.0
+        specifier: 4.3.5
         version: 4.3.5
 
 packages:
