@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>joshka/renovate-config"],
+  "extends": ["github>joshka/renovate-config", "github>joshka/renovate-config:hands-off"],
   "packageRules": [
     {
       "description": "`astro check` doesn't support TypeScript 7. Remove this when moving to @astrojs/ts-content-mapper",
