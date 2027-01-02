@@ -2,4 +2,8 @@ allowBuilds:
   esbuild: true
   sharp: true
 overrides:
+  # svgo, which Astro uses, asks for versions with security advisories and has no fixed release yet.
+  # Remove these once it does: https://github.com/svg/svgo/releases
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0
   yaml: 2.9.1
